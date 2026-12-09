@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Bus Parking - Playable</title>
+<style>
+:root{--k:min(1px,calc(100vw/360))}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#c9d3ee;font-family:Roboto,"Segoe UI",Helvetica,Arial,sans-serif}
+iframe{position:absolute;left:0;top:0;width:100%;height:calc(100% - 90*var(--k));border:0;display:block}
+.bgbar{position:absolute;left:calc(16*var(--k));right:calc(16*var(--k));bottom:calc(18*var(--k));height:calc(64*var(--k));border-radius:calc(32*var(--k));border:0;background:linear-gradient(#3FCB5B,#26AE43);box-shadow:0 calc(3*var(--k)) calc(8*var(--k)) rgba(0,0,0,.25);display:flex;align-items:center;padding:0 calc(10*var(--k));color:#fff;cursor:pointer;text-align:left;animation:bgbarpulse 1.6s infinite;font:inherit}
+.bgbar:active{transform:scale(.98)}
+.bg-ic{width:calc(46*var(--k));height:calc(46*var(--k));flex:none;border-radius:calc(12*var(--k));background:#fff url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2080%2080%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2274%22%20height%3D%2274%22%20rx%3D%2214%22%20fill%3D%22%23ffc928%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2216%22%20width%3D%2252%22%20height%3D%2246%22%20rx%3D%229%22%20fill%3D%22%23ff7a1a%22%20stroke%3D%22%233a2a10%22%20stroke-width%3D%222.5%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%2222%22%20width%3D%2240%22%20height%3D%2216%22%20rx%3D%224%22%20fill%3D%22%23cfefff%22%20stroke%3D%22%233a2a10%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M40%2022v16%22%20stroke%3D%22%233a2a10%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2226%22%20cy%3D%2254%22%20r%3D%224.5%22%20fill%3D%22%23fff%22%20stroke%3D%22%233a2a10%22%20stroke-width%3D%222%22%2F%3E%3Ccircle%20cx%3D%2254%22%20cy%3D%2254%22%20r%3D%224.5%22%20fill%3D%22%23fff%22%20stroke%3D%22%233a2a10%22%20stroke-width%3D%222%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2243%22%20width%3D%2224%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%23fff3d1%22%2F%3E%3C%2Fsvg%3E") center/cover no-repeat}
+.bg-tx{margin-left:calc(14*var(--k));flex:1;min-width:0}
+.bg-tx b{display:block;font-size:calc(19*var(--k));line-height:calc(22*var(--k));font-weight:700}
+.bg-tx span{display:block;font-size:calc(12*var(--k));opacity:.9;line-height:1.25}
+.bg-ch{width:calc(26*var(--k));height:calc(26*var(--k));fill:#fff;margin-right:calc(6*var(--k));flex:none}
+@keyframes bgbarpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+</style></head><body>
+<iframe src="bus-parking-game.html" title="Bus Parking" allow="autoplay" scrolling="no"></iframe>
+<button class="bgbar" id="cta" type="button" aria-label="Play Free - Get it on Google Play"><div class="bg-ic"></div><div class="bg-tx"><b>Play Free</b><span>Get it on Google Play</span></div><svg class="bg-ch" viewBox="0 0 24 24"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg></button>
+<script>
+var STORE="https://play.google.com/store/apps/details?id=com.braingames.busparking";
+document.getElementById('cta').onclick=function(){window.open(STORE,'_blank')};
+</script></body></html>
